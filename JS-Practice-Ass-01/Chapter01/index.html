@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chapter 01 - Alerts Practice</title>
+    <!-- 7a -->
+    <script>
+      console.log("7a: <script> inside <head>");
+    </script>
+  </head>
+  <body>
+    <!-- 7b -->
+    <script>
+      console.log("7b: <script> in <body> before HTML");
+    </script>
+
+    <h1>Chapter 01: Alerts &amp; Script Placement</h1>
+    <p>Open DevTools Console to inspect 7a, 7b, 7c, and 7d execution order.</p>
+
+    <!-- 7c -->
+    <script>
+      console.log("7c: <script> inside <body> HTML");
+    </script>
+
+    <script src="question-01.js"></script>
+    <script src="question-02.js"></script>
+    <script src="question-03.js"></script>
+    <script src="question-04.js"></script>
+    <script src="question-05.js"></script>
+    <script src="question-06.js"></script>
+
+    <!-- 7d -->
+
+    <script src="question-07.js"></script>
+
+    <script src="book-ex-02-alert-order.js"></script>
+    <script src="book-ex-01-alert.js"></script>
+  </body>
+</html>
